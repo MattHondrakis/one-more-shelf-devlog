@@ -12,7 +12,7 @@ if (typeof viewer.showModal === "function") {
       title.textContent = link.closest("article").querySelector("h3").textContent;
       image.width = Number(poster.getAttribute("width"));
       image.height = Number(poster.getAttribute("height"));
-      image.alt = link.getAttribute("aria-label");
+      image.alt = poster.alt;
       image.src = link.href;
       viewer.showModal();
     });

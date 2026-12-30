@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#153e3a">
   <meta name="description" content="One More Shelf is a roguelike video game about toy heroes exploring wooden playsets. Watch gameplay and follow its development in Godot.">
   <title>One More Shelf · A Toybox Roguelike</title>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
+  <script defer src="clip-viewer.js"></script>
 </head>
 <body>
   <header class="masthead">
@@ -22,7 +23,7 @@
           <h1 id="game-title">One More <span>Shelf</span></h1>
           <p class="game-subtitle">A Toybox Roguelike</p>
           <p class="intro">An indie video game about toy heroes exploring wooden playsets. Choose your party, watch them battle, and decide how your team grows between encounters.</p>
-          <a class="gameplay-link" href="#gameplay">Watch gameplay <span aria-hidden="true">▶</span></a>
+          <a class="gameplay-link" href="#legendary-skills">Watch the new skills <span aria-hidden="true">▶</span></a>
         </div>
         <figure class="shelf">
           <img src="assets/playset-shelf.webp" width="1280" height="720" alt="Three painted wooden playsets on a shelf: a castle among pine trees, a railway roundhouse, and a moon rocket.">
@@ -33,8 +34,44 @@
     <section id="development" class="wrap journal" aria-labelledby="journal-title">
       <div class="journal-heading">
         <h2 id="journal-title">Development notes</h2>
-        <time datetime="2026-12-05">December 5, 2026</time>
+        <time datetime="2026-12-29">December 29, 2026</time>
       </div>
+      <article id="legendary-skills" class="latest">
+        <div class="feature">
+          <div>
+            <h3>Two skills, one Legendary</h3>
+            <p>Watch the Archer’s second arrow. The first shot slows the Grenadier, so the next one hits for 44 damage. That’s <strong>Silken Hunt</strong>, a combination of Snare Shot and Pursuit.</p>
+            <p>Attacks used to overlap when several toys were ready at once. Now the battle clock pauses for each move. You can see the Knight rock back from the Grenadier’s shot, regain his footing and counter with Riposte. Nobody’s cooldown advances during that exchange.</p>
+          </div>
+          <figure class="live-battle">
+            <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/silken-hunt.webp" aria-label="Silken Hunt and Defiant Riposte in a staged Pineglass Trail fight">
+              <source src="assets/legendary-combat.mp4" type="video/mp4">
+              <track kind="captions" label="English" srclang="en" src="assets/legendary-combat.vtt">
+              <a href="assets/legendary-combat.mp4">Watch the Legendary skills in combat</a>
+            </video>
+            <figcaption>Godot combat demo · 7.5 seconds · <a href="assets/legendary-combat.mp4">Full-size video</a></figcaption>
+          </figure>
+        </div>
+        <div class="entries">
+          <article>
+            <a class="preview" href="assets/combine-skills.png" aria-label="Enlarge the Archer’s Silken Hunt recipe">
+              <img loading="lazy" src="assets/combine-skills.png" width="1280" height="720" alt="Snare Shot and Pursuit selected in the Archer’s Combine Skills workshop, with the two required boss pieces listed.">
+            </a>
+            <h3>210 combinations to discover</h3>
+            <p>With 11 new skills, the Archer now has 66 pairs to try. The Wizard has 66 and the Knight has 78. Max out two skills on the same hero, then spend a Roundhouse Whistle and a Moonbeam Fin to unlock their Legendary.</p>
+            <p>Equip one Legendary per hero for a chance to draw it on your next run. Both original skills stay in the pool.</p>
+          </article>
+          <article>
+            <a class="preview" href="assets/try-cast.png" aria-label="Enlarge the Wizard’s Arcane Orb practice battle">
+              <img loading="lazy" src="assets/try-cast.png" width="1280" height="720" alt="The Wizard casts Bolt and Ember Orb together on a moonlit practice stage.">
+            </a>
+            <h3>Try a cast before you spend</h3>
+            <p>Open <strong>Skill Catalog → Combine Skills</strong> and choose <strong>Try Cast</strong>. You can test a locked pair against one or two enemies. The practice stage tracks damage dealt, health restored, damage blocked and time gained by delaying enemy attacks.</p>
+            <p>Press <strong>Space</strong> to pause. Step through the fight one action at a time to see exactly when each effect lands.</p>
+          </article>
+        </div>
+      </article>
+      <time class="earlier-date" datetime="2026-12-05">December 5, 2026</time>
       <article id="gameplay" class="live-battle">
         <h3>A battle on Pineglass Trail</h3>
         <p id="battle-description">Follow a party through combat and upgrades in this real-time recording from the game.</p>
@@ -61,5 +98,12 @@
       </aside>
     </section>
   </main>
+  <dialog class="clip-viewer" aria-labelledby="preview-title">
+    <header>
+      <h2 id="preview-title"></h2>
+      <form method="dialog"><button autofocus>Close</button></form>
+    </header>
+    <img class="clip-image" alt="">
+  </dialog>
 </body>
 </html>

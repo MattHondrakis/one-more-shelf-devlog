@@ -40,6 +40,16 @@ time { color: var(--muted); font-size: .9rem; }
 .live-battle p { max-width: 72ch; }
 .live-battle video { display: block; width: 100%; max-width: 1280px; height: auto; margin: 1rem 0 .35rem; border-radius: .4rem; background: #172522; }
 .video-link { font-size: .9rem; }
+.latest, .live-battle { scroll-margin-top: 1.5rem; }
+.feature { display: grid; grid-template-columns: 1fr 1.65fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; margin-block: 2rem; }
+.feature h3 { margin-top: 0; font-size: clamp(1.8rem, 3vw, 2.45rem); }
+.feature video { margin-top: 0; }
+.feature figcaption { color: var(--muted); font-size: .9rem; }
+.feature figcaption a, .section-link { white-space: nowrap; }
+.latest p + p { margin-top: .8rem; }
+.latest .preview { cursor: zoom-in; }
+.latest .preview:hover { border-color: var(--green); }
+.latest .preview img { aspect-ratio: 16/9; object-fit: contain; }
 .earlier-date { display: block; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #b9ad8d; }
 .entries { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.1rem; }
 .preview { display:block; position:relative; overflow:hidden; border-radius:.4rem; background:#d7e3d1; border:1px solid #c1c7ac; }
@@ -58,6 +68,10 @@ article p { max-width:57ch; }
 .clip-viewer h2 { font-size: clamp(1.1rem, 3vw, 1.65rem); }
 .clip-viewer button { font: 600 .9rem var(--text); cursor: pointer; color: var(--cream); background: var(--green); border: 0; border-radius: .25rem; padding: .45rem .8rem; }
 .clip-image { display: block; max-width: 100%; max-height: 75vh; height: auto; object-fit: contain; }
+@media (max-width: 940px) {
+  .feature { grid-template-columns: minmax(0,1fr); }
+  .feature p { max-width: 72ch; }
+}
 @media (max-width: 780px) {
   .cover-grid { grid-template-columns:1fr; gap:1.7rem; }
   h1 span { display:inline; }
@@ -68,4 +82,8 @@ article p { max-width:57ch; }
   .section-link { font-size:.78rem; }
   h1 { font-size:clamp(2.8rem,10vw,4rem); }
   .shelf figcaption { font-size:.74rem; }
+}
+@media (max-width: 370px) {
+  .nav { flex-wrap: wrap; gap: .25rem; }
+  .feature figcaption, .shelf figcaption { text-wrap: balance; }
 }
