@@ -4,6 +4,6 @@
 
 The devlog follows my work on character animation, combat design, and game balance. I use simulations to test how changes affect the difficulty of a run.
 
-[Watch Legendary skills in combat](https://matthondrakis.github.io/one-more-shelf-devlog/#legendary-skills) · [Watch a Pineglass run](https://matthondrakis.github.io/one-more-shelf-devlog/#gameplay) · [Read the development notes](https://matthondrakis.github.io/one-more-shelf-devlog/#development)
+[Watch the latest gameplay](https://matthondrakis.github.io/one-more-shelf-devlog/#gameplay) · [Watch a Pineglass run](https://matthondrakis.github.io/one-more-shelf-devlog/#pineglass-trail) · [Read the development notes](https://matthondrakis.github.io/one-more-shelf-devlog/#development)
 
 ![Pineglass Trail, Tumbletrack Junction and Moonbeam Launchpad on the playset shelf](assets/playset-shelf.webp)

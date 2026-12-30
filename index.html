@@ -23,7 +23,7 @@
           <h1 id="game-title">One More <span>Shelf</span></h1>
           <p class="game-subtitle">A Toybox Roguelike</p>
           <p class="intro">An indie video game about toy heroes exploring wooden playsets. Choose your party, watch them battle, and decide how your team grows between encounters.</p>
-          <a class="gameplay-link" href="#legendary-skills">Watch the new skills <span aria-hidden="true">▶</span></a>
+          <a class="gameplay-link" href="#gameplay">Watch the latest gameplay <span aria-hidden="true">▶</span></a>
         </div>
         <figure class="shelf">
           <img src="assets/playset-shelf.webp" width="1280" height="720" alt="Three painted wooden playsets on a shelf: a castle among pine trees, a railway roundhouse, and a moon rocket.">
@@ -43,7 +43,8 @@
             <p>Watch the Archer’s second arrow. The first shot slows the Grenadier, so the next one hits for 44 damage. That’s <strong>Silken Hunt</strong>, a combination of Snare Shot and Pursuit.</p>
             <p>Attacks used to overlap when several toys were ready at once. Now the battle clock pauses for each move. You can see the Knight rock back from the Grenadier’s shot, regain his footing and counter with Riposte. Nobody’s cooldown advances during that exchange.</p>
           </div>
-          <figure class="live-battle">
+          <!-- Keep #gameplay on the featured video for the GitHub profile and existing bookmarks. -->
+          <figure id="gameplay" class="live-battle">
             <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/silken-hunt.webp" aria-label="Silken Hunt and Defiant Riposte in a staged Pineglass Trail fight">
               <source src="assets/legendary-combat.mp4" type="video/mp4">
               <track kind="captions" label="English" srclang="en" src="assets/legendary-combat.vtt">
@@ -72,7 +73,7 @@
         </div>
       </article>
       <time class="earlier-date" datetime="2026-12-05">December 5, 2026</time>
-      <article id="gameplay" class="live-battle">
+      <article id="pineglass-trail" class="live-battle">
         <h3>A battle on Pineglass Trail</h3>
         <p id="battle-description">Follow a party through combat and upgrades in this real-time recording from the game.</p>
         <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/pineglass-live-poster-0c62d8d9a845.webp" aria-label="Pineglass Trail gameplay" aria-describedby="battle-description">
